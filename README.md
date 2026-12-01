@@ -44,18 +44,26 @@ football model and integrated into my personal website.
 
 ### Prerequisites
 
-- Python 3.9+
+- Python 3.15
 - A [Betfair Exchange](https://developer.betfair.com) account with API access
   (same credentials as pl-predictor)
 
 ### Install dependencies
 
+Dependencies are pinned in `requirements.txt`. `run_daily.ps1` and
+`run_retrain.ps1` use `.venv\Scripts\python.exe`, so the venv must live in
+the repo root:
+
 ```powershell
 cd tennis-predictor
-python -m venv .venv
+py -3.15 -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
+
+Saved models (`models/*.joblib`) are tied to the scikit-learn / xgboost
+versions that trained them. After changing those pins, run `run_retrain.ps1`
+before the next daily run.
 
 ### Configure credentials
 
