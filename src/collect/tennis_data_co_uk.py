@@ -1,8 +1,8 @@
 """
 Download ATP match results from tennis-data.co.uk.
 
-Used as a supplement to Jeff Sackmann's data for years that Sackmann has not
-yet published.  Updated ~daily by the site maintainer.
+Used as a supplement to Jeff Sackmann's data for matches after his final
+snapshot (8 Jun 2026).  Updated ~daily by the site maintainer.
 
 Match results are downloaded without odds (Betfair Exchange odds are not
 available from this source).  A separate download_historical_odds() function

@@ -11,11 +11,15 @@ football model and integrated into my personal website.
 
 ## How it works
 
-1. **Data** — Historical ATP match results are downloaded from
-   [Jeff Sackmann's tennis_atp](https://github.com/JeffSackmann/tennis_atp) repo
-   (2000–present) and supplemented with
-   [tennis-data.co.uk](http://www.tennis-data.co.uk) for the current season
-   (updated ~daily).
+1. **Data** — Historical ATP match results (2000 to 8 Jun 2026) compiled by
+   Jeff Sackmann. His `tennis_atp` repo was removed from GitHub in 2026, so the
+   collector reads its final snapshot from the
+   [tennis-sackmann-archive](https://github.com/Aneeshers/tennis-sackmann-archive)
+   mirror ([Hugging Face copy](https://huggingface.co/datasets/Aneeshers/tennis-sackmann-archive);
+   a fork pinned to upstream commit `712be0c` is the last fallback). Data is
+   CC BY-NC-SA 4.0: non-commercial use, with attribution to Jeff Sackmann.
+   Matches after the snapshot are supplemented from
+   [tennis-data.co.uk](http://www.tennis-data.co.uk).
 
 2. **Features** — For each match the model uses:
    - Overall and surface-specific ELO ratings (K=32, computed pre-match)
